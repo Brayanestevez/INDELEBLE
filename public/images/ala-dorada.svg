@@ -1,0 +1,25 @@
+<svg width="270" height="210" viewBox="-5 -25 270 210" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="5%" y1="0%" x2="95%" y2="100%">
+      <stop offset="0%"   stop-color="#f5e070"/>
+      <stop offset="20%"  stop-color="#fff8c0"/>
+      <stop offset="45%"  stop-color="#c89018"/>
+      <stop offset="70%"  stop-color="#e8c848"/>
+      <stop offset="100%" stop-color="#906010"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g transform="translate(108,8)" filter="url(#glow)">
+    <path d="M-60,60 C-42,18 8,-8 58,-14 C92,-18 116,-6 122,14 C128,30 118,52 96,64"
+          fill="none" stroke="url(#g)" stroke-width="15" stroke-linecap="round"/>
+    <path d="M-60,60 C-58,82 -56,118 -54,143"
+          fill="none" stroke="url(#g)" stroke-width="15" stroke-linecap="round"/>
+    <path d="M-54,88 C-24,75 22,72 58,80"
+          fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M-54,118 C-28,108 8,106 34,112"
+          fill="none" stroke="url(#g)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

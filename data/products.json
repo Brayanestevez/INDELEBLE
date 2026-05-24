@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Anillo Eternidad",
+    "price": 189,
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?q=80&w=870&auto=format&fit=crop",
+    "description": "Anillo de oro con diamantes en engaste de canal. Símbolo de amor eterno y elegancia atemporal."
+  },
+  {
+    "id": 2,
+    "name": "Collar Soleil",
+    "price": 249,
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=987&auto=format&fit=crop",
+    "description": "Delicado collar en oro de 18k con colgante de circonita. Diseño minimalista para el día a día."
+  },
+  {
+    "id": 3,
+    "name": "Aretes Luna",
+    "price": 129,
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=870&auto=format&fit=crop",
+    "description": "Aretes en plata 925 con forma de media luna. Ligeros y versátiles para cualquier ocasión."
+  },
+  {
+    "id": 4,
+    "name": "Pulsera Cascade",
+    "price": 219,
+    "image": "https://images.unsplash.com/photo-1611085583191-a3b181a88401?q=80&w=870&auto=format&fit=crop",
+    "description": "Pulsera artesanal en oro rosa con cadena tejida. Elegancia y feminidad en cada detalle."
+  },
+  {
+    "id": 5,
+    "name": "Anillo Solitario",
+    "price": 389,
+    "image": "https://images.unsplash.com/photo-1589674781759-c21c37956a44?q=80&w=870&auto=format&fit=crop",
+    "description": "Anillo solitario con diamante central de 0.5 quilates. La pieza perfecta para un momento único."
+  },
+  {
+    "id": 6,
+    "name": "Collar Perla",
+    "price": 179,
+    "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=870&auto=format&fit=crop",
+    "description": "Collar de perlas cultivadas con cierre en oro. Clásico atemporal con un toque de sofisticación."
+  },
+  {
+    "id": 7,
+    "name": "Aretes Diamante",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?q=80&w=870&auto=format&fit=crop",
+    "description": "Aretes de argolla en oro blanco con pavé de diamantes. Brillo y distinción garantizados."
+  },
+  {
+    "id": 8,
+    "name": "Pulsera Esmeralda",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?q=80&w=870&auto=format&fit=crop",
+    "description": "Pulsera en oro amarillo con esmeraldas naturales. Una joya que captura la naturaleza en su máximo esplendor."
+  },
+  {
+    "id": 9,
+    "name": "Collar Vintage",
+    "price": 159,
+    "image": "https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?q=80&w=870&auto=format&fit=crop",
+    "description": "Collar con colgante estilo vintage en plata oxidada. Para quienes aprecian la historia y el carácter."
+  },
+  {
+    "id": 10,
+    "name": "Set Nupcial",
+    "price": 549,
+    "image": "https://images.unsplash.com/photo-1543294001-f7cd5d7fb516?q=80&w=870&auto=format&fit=crop",
+    "description": "Set completo de collar y aretes para novia. Diseño en oro blanco con cristales Swarovski."
+  }
+]
